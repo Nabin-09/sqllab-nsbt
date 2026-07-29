@@ -1,0 +1,84 @@
+# =========================================================================
+# Maven Build Target
+# =========================================================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.flattened-pom.xml
+
+# Ensure the Maven Wrapper JAR is NOT ignored (if you use it)
+!/.mvn/wrapper/maven-wrapper.jar
+
+# =========================================================================
+# Compiled Java Classes & Logs
+# =========================================================================
+*.class
+*.log
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# =========================================================================
+# Spring Boot Specifics
+# =========================================================================
+.sts4-cache/
+.springBeans
+*.properties.local
+*.yml.local
+.env
+.env.local
+
+# =========================================================================
+# IntelliJ IDEA
+# =========================================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# =========================================================================
+# Eclipse / Spring Tool Suite (STS)
+# =========================================================================
+.placeholder
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.classpath
+.project
+.settings/
+.factorypath
+
+# =========================================================================
+# Visual Studio Code (VS Code)
+# =========================================================================
+.vscode/
+
+# =========================================================================
+# Operating System Files
+# =========================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
